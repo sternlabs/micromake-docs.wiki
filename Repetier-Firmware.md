@@ -2,9 +2,10 @@
 
 - clone `https://github.com/repetier/Repetier-Firmware`
 - checkout `master`
-- copy `Configuration.h` over
-- open the arduino IDE, *Ctrl+O* find `Repetier.ino`
-- click **upload**
+- copy [pulley/Configuration.h](https://github.com/sternlabs/micromake-docs/blob/master/pulley/Configuration.h) over
+- plug the USB cable (make sure the printer is ON)
+- open the Arduino IDE, *Ctrl+O* find `Repetier.ino`
+- click **upload** (second button top left corner)
 
 ### Errors
 
